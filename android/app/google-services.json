@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42728649412",
+    "project_id": "pqqrz5fpz2eiu61b2mcwks9ejilaxd",
+    "storage_bucket": "pqqrz5fpz2eiu61b2mcwks9ejilaxd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42728649412:android:c3218066c6a1c687be4f91",
+        "android_client_info": {
+          "package_name": "com.example.turf_time"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMF7eRsCWTBRv69hKe0y-_JPAvqwlIDwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
